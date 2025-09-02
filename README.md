@@ -16,7 +16,7 @@ Aplicación web desarrollada en React + Vite que permite consultar el clima actu
 1. Clona el repositorio:
 	```bash
 	git clone <url-del-repositorio>
-	cd Weather_app_2
+	cd Weather_app
 	```
 2. Instala las dependencias:
 	```bash
